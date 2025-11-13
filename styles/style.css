@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* === Global Font === */
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-optical-sizing: auto;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Shared Styles === */
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+main > section {
+  margin-top: 130px;
+}
+
+.display-flex {
+  display: flex;
+}
+
+.text-primary { color: #ff900e; }
+.text-grey { color: #424242; }
+.text-light-grey { color: #727272; }
+.bg-light { background-color: rgb(244, 214, 175); }
+
+/* === Buttons === */
+.btn-primary {
+  background-color: #ff900e;
+  color: white;
+  padding: 20px 25px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover { background-color: #e67c05; transform: scale(1.05); }
+.btn-primary:active { transform: scale(0.95); }
+
+/* === Section Titles === */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* === Header / Navbar === */
+header { padding: 20px 0; }
+
+.navbar {
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+.brand { font-weight: 700; font-size: 3rem; }
+.nav-links { display: flex; gap: 30px; }
+.nav-item { list-style: none; }
+.nav-link {
+  text-decoration: none;
+  font-weight: 500;
+  color: #424242;
+  transition: color 0.3s ease;
+}
+.nav-link:hover { color: #ff900e; }
+
+/* === Banner === */
+.banner {
+  max-width: 850px;
+  margin: 50px auto 0 auto;
+  text-align: center;
+}
+.banner img {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  height: auto;
+}
+.banner-title { font-weight: 700; font-size: 4rem; }
+
+/* === Teams & Features Section === */
+.teams {
+  align-items: center;
+  gap: 40px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.team-img-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.team-img-container img { width: 100%; }
+.our-features { max-width: 530px; }
+.part1 { font-weight: 500; }
+
+/* === Features Section === */
+.features {
+  display: flex;
+  gap: 140px;
+  flex-wrap: wrap;
+}
+.feature-card {
+  padding: 30px;
+  box-shadow: 0px 4px 30px rgba(0,0,0,0.06);
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+.feature-card .feature-tittle, .feature-card .feature-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin: 0 0 10px 0;
+}
+#feature-section-title {
+  border-left:5px solid #ff900e;
+  padding-left: 20px;
+}
+.feature-architect {
+  width: 100%;
+  text-align: center;
+}
+.feature-architect img {
+  max-width: 350px;
+  width: 80%;
+  height: auto;
+}
+#experience-badge {
+  padding: 45px 42px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: -100px;
+  margin-left: -100px;
+}
+#experience-year {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+/* === Facts Section === */
+.facts-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+}
+.fact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border: 1px solid #ff900e;
+  border-radius: 8px;
+  text-align: center;
+}
+.fact-number {
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin: 5px 0 10px 0;
+}
+.fact-name { font-size: 1.25rem; font-weight: 600; }
+.fact-description { max-width: 540px; }
+
+/* === Sponsors Section === */
+.sponsors-info{
+  max-width: 540px;
+  margin: 50px auto;
+  text-align: center;
+}
+.sponsors-companies{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+.sponsors-companies img { filter: grayscale(100%); width: 100%; }
+
+/* === Footer === */
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #727272;
+}
+
+/* === Responsive: Small devices === */
+@media screen and (max-width: 576px) {
+  /* Navbar */
+  .navbar, .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-links { gap: 8px; }
+
+  /* Banner */
+  .banner-title { font-size: 2rem; }
+
+  /* Teams */
+  .team-img-container { grid-template-columns: 1fr; gap: 20px; }
+
+  /* Facts */
+  .facts-container { grid-template-columns: 1fr; justify-items: center; gap: 24px; }
+  .fact-card { width: 240px; height: 240px; margin: 0 auto; }
+
+  /* Sponsors */
+  .sponsors-companies { grid-template-columns: 1fr; gap: 20px; justify-items: center; }
+
+  /* Features Section */
+  .features {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .features > div:first-child, .feature-architect { width: 100%; }
+  .feature-architect img { width: 100%; max-width: 250px; }
+  #experience-badge { margin-top: 15px; margin-left: 0; }
+}
+
+/* === Responsive: Medium devices (Tablet) === */
+@media screen and (max-width: 992px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0;
+  }
+  .nav-links { flex-direction: column; gap: 10px; text-align: center; }
+
+  .features {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .features > div:first-child {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .feature-architect {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+  }
+  .feature-architect img { max-width: 300px; width: 80%; }
+  #experience-badge {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  /* Teams */
+  .team-img-container { grid-template-columns: repeat(2, 1fr); }
+
+  /* Facts */
+  .facts-container { grid-template-columns: repeat(2, 1fr); gap: 50px; justify-items: center; }
+
+  /* Sponsors */
+  .sponsors-companies { grid-template-columns: repeat(2, 1fr); gap: 50px; justify-items: center; }
+}
